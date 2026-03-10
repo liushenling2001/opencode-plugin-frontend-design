@@ -1,0 +1,11 @@
+# 前端设计插件
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+.env
+.env.local
+*.swp
+*.swo
+*~
